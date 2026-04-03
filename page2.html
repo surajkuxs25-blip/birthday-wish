@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gift 🎁</title>
+
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff758c,#ff7eb3);
+  color:white;
+  padding-top:120px;
+}
+
+.gift{
+  font-size:100px;
+  cursor:pointer;
+  animation:bounce 1s infinite alternate;
+}
+
+@keyframes bounce{
+  from{transform:translateY(0);}
+  to{transform:translateY(-20px);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Tap the Gift 🎁</h1>
+
+<div class="gift" onclick="next()">🎁</div>
+
+<script>
+function next(){
+  window.location.href="page3.html";
+}
+</script>
+
+</body>
+</html>
